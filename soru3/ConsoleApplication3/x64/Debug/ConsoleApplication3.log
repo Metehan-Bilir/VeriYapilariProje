@@ -1,0 +1,4 @@
+﻿  ConsoleApplication3.cpp
+C:\Users\Metehan\source\repos\ConsoleApplication3\ConsoleApplication3\ConsoleApplication3.cpp(33,17): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+C:\Users\Metehan\source\repos\ConsoleApplication3\ConsoleApplication3\ConsoleApplication3.cpp(55,17): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ConsoleApplication3.vcxproj -> C:\Users\Metehan\source\repos\ConsoleApplication3\x64\Debug\ConsoleApplication3.exe
